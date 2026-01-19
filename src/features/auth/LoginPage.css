@@ -1,0 +1,184 @@
+/* Mobile-first base styles */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(46, 125, 50, 0.08) 0%, rgba(25, 118, 210, 0.12) 100%);
+  padding: 20px 8px;
+  box-sizing: border-box;
+}
+
+.login-background {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-content {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.login-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+}
+
+.login-card .ant-card-body {
+  padding: 12px;
+}
+
+.login-card .ant-space-vertical {
+  width: 100%;
+  gap: 10px !important;
+}
+
+.login-card .ant-form-item {
+  margin-bottom: 6px;
+}
+
+.login-card .ant-form-item-label {
+  padding-bottom: 4px;
+}
+
+.login-card .ant-input,
+.login-card .ant-select-selector {
+  height: 36px;
+  font-size: 14px;
+}
+
+.login-card .ant-btn {
+  height: 36px;
+  font-size: 14px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.login-logo {
+  font-size: 28px;
+  color: #2E7D32;
+  margin-bottom: 8px;
+}
+
+.login-title {
+  color: #212121;
+  margin-bottom: 4px !important;
+  font-size: 18px !important;
+  font-weight: 600;
+}
+
+.login-subtitle {
+  font-size: 12px;
+  color: #757575;
+  margin-bottom: 0;
+}
+
+.login-mission {
+  text-align: center;
+  padding: 6px 10px;
+  background: #F5F7FA;
+  border-radius: 6px;
+  margin-bottom: 0;
+}
+
+.mission-text {
+  margin: 0;
+  color: #424242;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 6px;
+}
+
+.login-footer .ant-typography {
+  font-size: 11px;
+}
+
+/* Tablet and up - Progressive enhancement */
+@media (min-width: 600px) {
+  .login-container {
+    padding: 32px 16px;
+  }
+  
+  .login-card .ant-card-body {
+    padding: 20px;
+  }
+  
+  .login-card .ant-space-vertical {
+    gap: 14px !important;
+  }
+  
+  .login-card .ant-form-item {
+    margin-bottom: 8px;
+  }
+  
+  .login-logo {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+  
+  .login-title {
+    font-size: 22px !important;
+    margin-bottom: 6px !important;
+  }
+  
+  .login-subtitle {
+    font-size: 13px;
+  }
+  
+  .login-mission {
+    padding: 8px 12px;
+  }
+  
+  .mission-text {
+    font-size: 12px;
+  }
+  
+  .login-footer {
+    margin-top: 8px;
+  }
+  
+  .login-footer .ant-typography {
+    font-size: 12px;
+  }
+  
+  .login-card .ant-input,
+  .login-card .ant-select-selector {
+    height: 40px;
+  }
+  
+  .login-card .ant-btn {
+    height: 40px;
+  }
+}
+
+/* Desktop - Further enhancement */
+@media (min-width: 960px) {
+  .login-container {
+    padding: 40px 24px;
+  }
+  
+  .login-logo {
+    font-size: 40px;
+  }
+  
+  .login-title {
+    font-size: 24px !important;
+  }
+  
+  .login-subtitle {
+    font-size: 14px;
+  }
+}
